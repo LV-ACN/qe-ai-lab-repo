@@ -1,0 +1,16 @@
+{
+  "testCaseId": "TC-002",
+  "path": "/rooms.html?propertyId=BLR-001",
+  "data": {
+    "propertyId": "BLR-001",
+    "roomTestId": "select-room-RM-101",
+    "guestName": "Asha Rao",
+    "guestEmail": "asha.rao@example.com",
+    "guestPhone": "+91-9876543210"
+  },
+  "expected": {
+    "reservationNumberPattern": "^BWR-\\d{6}$",
+    "propertyName": "Breezewood Residency Bengaluru",
+    "stayDates": "2026-12-10 to 2026-12-12"
+  }
+}
