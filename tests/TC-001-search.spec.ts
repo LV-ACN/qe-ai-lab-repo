@@ -9,7 +9,7 @@ test('TC-001 - Search for Bengaluru hotels returns seeded property', async ({ pa
   await page.getByTestId('check-out-input').fill(tc.data.checkOut);
   await page.getByTestId('rooms-input').fill(tc.data.rooms);
   await page.getByTestId('adults-input').fill(tc.data.adults);
-  await page.getByRole('button', { name: tc.data.searchButtonName }).click();
+  await page.getByTestId('search-submit').click();
 
   await expect(page.getByTestId('search-results')).toBeVisible();
   await expect(page.getByTestId('property-card').first()).toBeVisible();
